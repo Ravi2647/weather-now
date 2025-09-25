@@ -30,3 +30,11 @@ Built for outdoor enthusiasts like Jamie who want instant weather updates.
    ```bash
    git clone <your-repo-link>
    cd weather-now
+2. Install dependencies:
+   ```bash
+   npm install
+3. Run the development server:
+    ```bash
+    npm run dev
+4. Open your browser at:
+    (http://localhost:5173)
